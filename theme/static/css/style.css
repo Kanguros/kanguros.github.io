@@ -50,8 +50,8 @@ body {
     line-height: 1.6;
     margin: 0;
     transition:
-        background 0.3ms,
-        color 0.3ms;
+        background 0.3s,
+        color 0.3s;
 }
 
 h1,
@@ -185,6 +185,10 @@ nav a {
 }
 
 .toggle-icon {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
     font-size: 1.3em;
     margin-left: 0.5rem;
     margin-right: 0.2rem;
@@ -630,5 +634,21 @@ article table td + td {
     a[href^="javascript:"]:after {
         content: "";
         /* Don't show internal anchors or scripts */
+    }
+}
+
+/* Accessibility */
+:focus-visible {
+    outline: 2px solid var(--color-link-hover);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
     }
 }
