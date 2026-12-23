@@ -7,6 +7,42 @@ summary: Aktualne informacje o stanie zdrowia babci.
 
 [TOC]
 
+## 12.2026
+
+### Leki (o porach dnia)
+
+| Kiedy | Leki |
+| :--- | :--- |
+| **Po wstaniu** | Euthyrox 75 µg<br>- 1 tab. pon-pt<br>- 1/2 tab. sob-ndz |
+| **Przed śniadaniem** | IPP 40 mg |
+| **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Proaxon 1000 mg/10 ml (co 2-gi dzień) |
+| **Po obiedzie** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg <br>3. Lacipil 2 mg (1/2 tab.)  |
+| **Po kolacji** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg<br>3. Atrox 20 mg <br>4. Magne B6 <br>5. Famogast |
+| **Wieczorem** | 1. Convulex syrop 50 mg/ml (1 ml codziennie)<br>2. Trittico CR 75 mg (2/3 tab. codziennie) |
+
+### Leki
+
+Te same leki co wyżej ale w standardowej notacji.
+
+| Lek | Kiedy |
+| :--- | :--- |
+| Cavinton Forte 10 mg | 1-1-1 |
+| Pradaxa 110 mg | 1-0-0 |
+| Siofor 500 mg | 1-1-1 |
+| Euthyrox 75 µg | 1-0-0 (pon-pt)<br>1/2-0-0 (sob-ndz)<br>na czczo |
+| IPP 40 mg | 1-0-0 |
+| Atrox 20 mg | 0-0-1 |
+| Digoxin 100 µg | 1-0-0 (pon-pt) |
+| Asentra 100 mg | 1-0-0 |
+| Magne B6 | 1-0-1 |
+| Geriavit | 1-0-0 |
+| Memantine 20 mg | 1-0-0 |
+| Proaxon 1000 mg/10 ml | 1-0-0 (co 2-gi dzień) |
+| Trittico CR 75 mg | 0-0-2/3 |
+| Convulex syrop 50 mg/ml | 1 ml wieczorem codziennie |
+| Famogast | 0-0-1 |
+| Lacipil 2 mg | 0-1/2-0 |
+
 ## 01.07.2026
 
 ### Leki (o porach dnia)
