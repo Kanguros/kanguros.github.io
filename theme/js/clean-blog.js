@@ -28,6 +28,7 @@ function setTheme(isDark) {
     const icon = document.getElementById("toggle-icon");
     if (icon) {
         icon.textContent = isDark ? "☽" : "☀";
+        icon.setAttribute("aria-pressed", String(isDark));
     }
     localStorage.setItem("theme", isDark ? "dark" : "light");
 }
