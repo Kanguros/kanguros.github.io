@@ -9,8 +9,6 @@ summary: Aktualne informacje o stanie zdrowia babci.
 
 ## 12.2026
 
-Aktualizacja na podstawie notatki dr. Kurka z 21.10.2026. Pozostałe leki zgodnie z rozpiską z 01.07.2026.
-
 ### Leki (o porach dnia)
 
 | Kiedy | Leki |
@@ -20,8 +18,7 @@ Aktualizacja na podstawie notatki dr. Kurka z 21.10.2026. Pozostałe leki zgodni
 | **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Proaxon 1000 mg/10 ml (co 2-gi dzień) |
 | **Po obiedzie** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg <br>3. Lacipil 2 mg (1/2 tab.) <br>4. Dicopeg 1 saszetka (doraźnie) |
 | **Po kolacji** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg<br>3. Atrox 20 mg <br>4. Magne B6 <br>5. Famogast |
-| **Wieczorem** | 1. Convulex syrop 50 mg/ml (1 ml codziennie)<br>2. Trittico CR 75 mg (1/3 tab. przez tydzień, później 2/3 tab. codziennie) |
-| **Jednorazowo** | Zentel 400 mg (1 tab., ewentualnie powtórzyć po 3 tygodniach) |
+| **Wieczorem** | 1. Convulex syrop 50 mg/ml (1 ml codziennie)<br>2. Trittico CR 75 mg (2/3 tab. codziennie) |
 
 ### Leki
 
@@ -41,9 +38,8 @@ Te same leki co wyżej ale w standardowej notacji.
 | Geriavit | 1-0-0 |
 | Memantine 20 mg | 1-0-0 |
 | Proaxon 1000 mg/10 ml | 1-0-0 (co 2-gi dzień) |
-| Trittico CR 75 mg | 0-0-1/3 (przez tydzień)<br>0-0-2/3 (później, codziennie) |
+| Trittico CR 75 mg | 0-0-2/3 |
 | Convulex syrop 50 mg/ml | 1 ml wieczorem codziennie |
-| Zentel 400 mg | 1 tab. jednorazowo |
 | Famogast | 0-0-1 |
 | Dicopeg | 0-1-0 (doraźnie) |
 | Lacipil 2 mg | 0-1/2-0 |
