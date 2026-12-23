@@ -74,7 +74,7 @@
                 {% set nav_url = SITEURL + "/" + link %}
                 <a class="link" href="{{ nav_url }}" title="{{ title }}" aria-label="{{ title }}">{{ title }}</a>
                 {% endfor %}
-                <span class="toggle-icon" id="toggle-icon" onclick="toggleDarkMode()">☀</span>
+                <button type="button" class="toggle-icon" id="toggle-icon" onclick="toggleDarkMode()" aria-label="Toggle dark mode" aria-pressed="false">☀</button>
             </div>
         </nav>
     </header>
