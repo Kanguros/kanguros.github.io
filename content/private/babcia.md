@@ -15,10 +15,10 @@ summary: Aktualne informacje o stanie zdrowia babci.
 | :--- | :--- |
 | **Po wstaniu** | Euthyrox 75 µg<br>- 1 tab. pon-pt<br>- 1/2 tab. sob-ndz |
 | **Przed śniadaniem** | IPP 40 mg |
-| **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Proaxon 1000 mg/10 ml (co 2-gi dzień) |
+| **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Proaxon 1000 mg/10 ml (co 2-gi dzień)<br>10. Convulex syrop 50 mg/ml (1 ml codziennie) |
 | **Po obiedzie** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg <br>3. Lacipil 2 mg (1/2 tab.)  |
 | **Po kolacji** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg<br>3. Atrox 20 mg <br>4. Magne B6 <br>5. Famogast |
-| **Wieczorem** | 1. Convulex syrop 50 mg/ml (1 ml codziennie)<br>2. Trittico CR 75 mg (2/3 tab. codziennie) |
+| **Wieczorem** | Trittico CR 75 mg (2/3 tab. codziennie) |
 
 ### Leki
 
@@ -39,7 +39,7 @@ Te same leki co wyżej ale w standardowej notacji.
 | Memantine 20 mg | 1-0-0 |
 | Proaxon 1000 mg/10 ml | 1-0-0 (co 2-gi dzień) |
 | Trittico CR 75 mg | 0-0-2/3 |
-| Convulex syrop 50 mg/ml | 1 ml wieczorem codziennie |
+| Convulex syrop 50 mg/ml | 1 ml rano codziennie |
 | Famogast | 0-0-1 |
 | Lacipil 2 mg | 0-1/2-0 |
 
