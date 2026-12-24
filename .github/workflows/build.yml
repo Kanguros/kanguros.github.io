@@ -4,15 +4,23 @@ on:
   push:
     branches:
       - master
+  pull_request:
+    branches:
+      - master
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  build_job:
+  build:
     name: Build
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout master branch
-        id: checkout-master
+      - name: Checkout
         uses: actions/checkout@v2
 
       - name: Set up Node.js
@@ -27,21 +35,41 @@ jobs:
         uses: actions/setup-python@v2
         with:
           python-version: "3.10"
+
       - name: Install poetry
-        run: |
-          pip install -v poetry
+        run: pip install -v poetry
 
       - name: Install site dependencies
-        run: |
-          poetry install -vv --no-root
+        run: poetry install -vv --no-root
 
       - name: Generate site
-        id: run-pelican
-        run: |
-          poetry run pelican content --output output --settings publishconf.py --fatal errors
+        run: poetry run pelican content --output output --settings publishconf.py --fatal errors
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: ./output
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    name: Deploy
+    needs: build
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/master' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download site artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: ./output
+
       - name: Push to GHPage
         uses: peaceiris/actions-gh-pages@v3
-        if: ${{ github.ref == 'refs/heads/master' }}
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: deploy
