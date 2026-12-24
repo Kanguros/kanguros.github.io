@@ -15,6 +15,51 @@ summary: Aktualne informacje o stanie zdrowia babci.
 | :--- | :--- |
 | **Po wstaniu** | Euthyrox 75 µg<br>- 1 tab. pon-pt<br>- 1/2 tab. sob-ndz |
 | **Przed śniadaniem** | IPP 40 mg |
+| **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Debridat 100 mg |
+| **Po obiedzie** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg <br>3. Lacipil 2 mg (1/2 tab.)  |
+| **Po kolacji** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg<br>3. Atrox 20 mg <br>4. Magne B6 <br>5. Debridat 100 mg |
+| **Wieczorem** | Trittico CR 75 mg (1 tab. codziennie) |
+
+### Leki
+
+Te same leki co wyżej ale w standardowej notacji.
+
+| Lek | Kiedy |
+| :--- | :--- |
+| Cavinton Forte 10 mg | 1-1-1 |
+| Pradaxa 110 mg | 1-0-0 |
+| Siofor 500 mg | 1-1-1 |
+| Euthyrox 75 µg | 1-0-0 (pon-pt)<br>1/2-0-0 (sob-ndz)<br>na czczo |
+| IPP 40 mg | 1-0-0 |
+| Atrox 20 mg | 0-0-1 |
+| Digoxin 100 µg | 1-0-0 (pon-pt) |
+| Asentra 100 mg | 1-0-0 |
+| Magne B6 | 1-0-1 |
+| Geriavit | 1-0-0 |
+| Memantine 20 mg | 1-0-0 |
+| Debridat 100 mg | 1-0-1 |
+| Trittico CR 75 mg | 0-0-1 |
+| Lacipil 2 mg | 0-1/2-0 |
+
+
+### Zmiany
+
+| Zmiana | Lek | Uwagi |
+| :--- | :--- | :--- |
+| **Usunięty** | Proaxon 1000 mg/10 ml | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Usunięty** | Convulex syrop 50 mg/ml | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Usunięty** | Famogast | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Dodany** | Debridat 100 mg | Nowy lek; dawkowanie 1-0-1 |
+| **Zmiana dawkowania** | Trittico CR 75 mg | Zwiększono z 2/3 tabletki do 1 tabletki wieczorem (0-0-1) |
+
+## 10.2026
+
+### Leki (o porach dnia)
+
+| Kiedy | Leki |
+| :--- | :--- |
+| **Po wstaniu** | Euthyrox 75 µg<br>- 1 tab. pon-pt<br>- 1/2 tab. sob-ndz |
+| **Przed śniadaniem** | IPP 40 mg |
 | **Po śniadaniu** | 1. Cavinton Forte 10 mg <br>2. Pradaxa 110 mg <br>3. Siofor 500 mg<br>4. Digoxin 100 µg (pon-pt) <br>5. Magne B6 <br>6. Geriavit <br>7. Asentra 100 mg <br>8. Memantine 20 mg<br>9. Proaxon 1000 mg/10 ml (co 2-gi dzień)<br>10. Convulex syrop 50 mg/ml (1 ml codziennie) |
 | **Po obiedzie** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg <br>3. Lacipil 2 mg (1/2 tab.)  |
 | **Po kolacji** | 1. Cavinton Forte 10 mg <br>2. Siofor 500 mg<br>3. Atrox 20 mg <br>4. Magne B6 <br>5. Famogast |
@@ -42,6 +87,17 @@ Te same leki co wyżej ale w standardowej notacji.
 | Convulex syrop 50 mg/ml | 1 ml rano codziennie |
 | Famogast | 0-0-1 |
 | Lacipil 2 mg | 0-1/2-0 |
+
+
+### Zmiany
+
+| Zmiana | Lek | Uwagi |
+| :--- | :--- | :--- |
+| **Zmiana dawkowania** | Memantine | Zwiększono z 15 mg (10 mg + 5 mg) do 20 mg rano (1-0-0) |
+| **Dodany** | Proaxon 1000 mg/10 ml | Nowy lek; dawkowanie 1-0-0 co 2-gi dzień |
+| **Dodany** | Trittico CR 75 mg | Nowy lek; dawkowanie 2/3 tabletki wieczorem (0-0-2/3) |
+| **Dodany** | Convulex syrop 50 mg/ml | Nowy lek; 1 ml rano codziennie |
+| **Usunięty** | Dicopeg | Usunięty z listy (był 0-1-0) |
 
 ## 01.07.2026
 
