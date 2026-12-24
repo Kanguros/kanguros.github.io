@@ -41,6 +41,17 @@ Te same leki co wyżej ale w standardowej notacji.
 | Trittico CR 75 mg | 0-0-1 |
 | Lacipil 2 mg | 0-1/2-0 |
 
+
+### Zmiany
+
+| Zmiana | Lek | Uwagi |
+| :--- | :--- | :--- |
+| **Usunięty** | Proaxon 1000 mg/10 ml | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Usunięty** | Convulex syrop 50 mg/ml | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Usunięty** | Famogast | Odstawiony wg notatki dr. Kurka z 23.12.2026 |
+| **Dodany** | Debridat 100 mg | Nowy lek; dawkowanie 1-0-1 |
+| **Zmiana dawkowania** | Trittico CR 75 mg | Zwiększono z 2/3 tabletki do 1 tabletki wieczorem (0-0-1) |
+
 ## 10.2026
 
 ### Leki (o porach dnia)
@@ -76,6 +87,17 @@ Te same leki co wyżej ale w standardowej notacji.
 | Convulex syrop 50 mg/ml | 1 ml rano codziennie |
 | Famogast | 0-0-1 |
 | Lacipil 2 mg | 0-1/2-0 |
+
+
+### Zmiany
+
+| Zmiana | Lek | Uwagi |
+| :--- | :--- | :--- |
+| **Zmiana dawkowania** | Memantine | Zwiększono z 15 mg (10 mg + 5 mg) do 20 mg rano (1-0-0) |
+| **Dodany** | Proaxon 1000 mg/10 ml | Nowy lek; dawkowanie 1-0-0 co 2-gi dzień |
+| **Dodany** | Trittico CR 75 mg | Nowy lek; dawkowanie 2/3 tabletki wieczorem (0-0-2/3) |
+| **Dodany** | Convulex syrop 50 mg/ml | Nowy lek; 1 ml rano codziennie |
+| **Usunięty** | Dicopeg | Usunięty z listy (był 0-1-0) |
 
 ## 01.07.2026
 
